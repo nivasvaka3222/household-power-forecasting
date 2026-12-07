@@ -1,0 +1,31 @@
+﻿# Household power forecasting: Python dependencies
+# Tested with Python 3.12. Install with: pip install -r requirements.txt
+
+# Data handling and numerics
+numpy==2.0.2
+pandas==3.0.2
+scipy==1.17.1
+
+# Plotting
+matplotlib==3.10.8
+
+# Statistical and machine-learning models
+statsmodels==0.15.0
+scikit-learn==1.6.1
+threadpoolctl==3.5.0
+
+# Foundation model (Chronos-Bolt, CPU inference)
+torch==2.15.0
+chronos-forecasting==2.3.2
+transformers==5.22.2
+accelerate==1.12.0
+einops==0.8.1
+safetensors==0.8.0
+huggingface-hub==2.4.0
+
+# Running the notebooks
+jupyter==1.1.1
+notebook==7.3.2
+ipykernel==6.29.5
+ipython==9.0.2
+nbconvert==7.16.6
